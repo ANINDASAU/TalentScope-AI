@@ -1,0 +1,26 @@
+{
+    "sport": "100m Sprint",
+    "video_analyzed": "vid2_01.mp4",
+    "performance_score": 94.42,
+    "injury_risk": "Low",
+    "injury_risk_probabilities": {
+        "High": 0.02,
+        "Low": 0.98,
+        "Medium": 0.0
+    },
+    "validity_flag": "Authentic",
+    "biomechanical_features": {
+        "mean_trunk_lean": 24.1,
+        "min_hip_flexion": 52.07,
+        "max_knee_ext": 179.9,
+        "mean_elbow_angle": 130.59,
+        "symmetry_score": 96.96,
+        "mean_velocity": 0.0207,
+        "velocity_smoothness": 0.9625,
+        "max_frame_jump": 0.0128,
+        "mean_visibility": 0.9506
+    },
+    "explainable_ai_feedback": [
+        "Arm swing angle (130.59 deg) deviates from optimal ~90 deg drive."
+    ]
+}
