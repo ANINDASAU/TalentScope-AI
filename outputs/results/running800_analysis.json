@@ -1,0 +1,25 @@
+{
+    "sport": "800m Run (Middle Distance)",
+    "performance_score": 58.33,
+    "injury_risk": "High",
+    "metrics": {
+        "avg_torso_lean_deg": 14.06,
+        "min_knee_angle_deg": 76.9,
+        "overstriding": true
+    },
+    "olympic_rules": {
+        "valid_running_form": false,
+        "rule_violations": [
+            "Overstriding detected: Front foot is landing too far ahead of your hips."
+        ],
+        "coaching_notes": [
+            "Good 800m running posture and torso lean.",
+            "Excessive knee flexion; focus on smooth, relaxed middle-distance cadence."
+        ],
+        "not_verifiable_from_2d_video": [
+            "Lane infringement before the 100m breakline (requires full-track overhead camera)",
+            "Obstruction / jostling against other runners",
+            "Official 800m split timing and finish-line photo"
+        ]
+    }
+}
