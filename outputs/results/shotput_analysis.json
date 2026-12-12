@@ -1,0 +1,14 @@
+{
+    "sport": "Shot Put (Glide / Spin)",
+    "performance_score": 51.75,
+    "injury_risk": "Medium",
+    "metrics": {
+        "release_angle_deg": 14.42,
+        "power_position_knee_angle_deg": 79.9,
+        "peak_wrist_speed": 3.91,
+        "elbow_dropped": false
+    },
+    "feedback": [
+        "Release angle is too low; aim closer to 40 degrees."
+    ]
+}
